@@ -3,9 +3,9 @@ name: Daily Videos
 on:
   schedule:
     # CRON-START (diatur otomatis oleh PAPIBAKUL STUDIO; run cadangan dilewati jika stok hari itu sudah ada)
-    - cron: '0 21 * * *'
-    - cron: '24 22 * * *'
-    - cron: '54 23 * * *'
+    - cron: '42 10 * * *'
+    - cron: '6 12 * * *'
+    - cron: '36 13 * * *'
     # CRON-END
   workflow_dispatch:
     inputs:
