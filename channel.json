@@ -1,6 +1,100 @@
 {
-  "brand": "Parallel Earth",
-  "videos_per_day": 2,
+  "brand": "Benbo TV",
+  "videos_per_day": 1,
   "youtube_channel_id": "",
-  "niche_mode": "whatif"
+  "niche_mode": "custom",
+  "visual": "cartoon",
+  "niche": "fakta sains seru dan rahasia alam sehari-hari",
+  "categories": [
+    "sains sehari-hari",
+    "rahasia alam",
+    "eksperimen seru",
+    "fakta unik dunia",
+    "misteri sains",
+    "fenomena alam",
+    "biologi seru"
+  ],
+  "tags": [
+    "faktasains",
+    "rahasiaalam",
+    "sainsindonesia",
+    "tahukahkamu",
+    "faktaunik",
+    "benbotv",
+    "edukasiseru"
+  ],
+  "cta_comment": "Fakta mana yang paling bikin kamu kaget? Tulis jawabanmu di komentar ya!",
+  "subscribe_line": "Yuk subscribe Benbo TV biar nggak ketinggalan rahasia sains seru lainnya!",
+  "character": {
+    "gaya": "mini",
+    "tokoh": "beruang",
+    "motif": "polos",
+    "rambut": "pendek",
+    "mata": "bulat",
+    "kepala": 48,
+    "tinggi": 42,
+    "lebar": 36,
+    "garis": 0,
+    "kotak": 0,
+    "kulit": "#3b82f6",
+    "baju": "#ffffff",
+    "celana": "#1e293b",
+    "helai": "#444444",
+    "warna_motif": "#ffffff",
+    "bagian": [
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "kacamata",
+        "warna": "#1e293b",
+        "warna2": "#2b2b29"
+      },
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "dasi_kupu",
+        "warna": "#e24b4a",
+        "warna2": "#fac775"
+      },
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "headphone",
+        "warna": "#1e293b",
+        "warna2": "#38bdf8"
+      },
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "kancing",
+        "warna": "#38bdf8",
+        "warna2": "#ffffff"
+      }
+    ]
+  },
+  "theme": "edu",
+  "duration": 45,
+  "language": "id",
+  "tts_voice": "Puck",
+  "music": "ceria"
 }
